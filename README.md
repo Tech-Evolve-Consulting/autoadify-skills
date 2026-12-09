@@ -30,7 +30,19 @@ hermes skills tap add Tech-Evolve-Consulting/autoadify-skills
 hermes skills install Tech-Evolve-Consulting/autoadify-skills/autoadify
 ```
 
-Then connect the MCP server (the skill walks you through it):
+**Gemini CLI**
+
+```bash
+gemini extensions install https://github.com/Tech-Evolve-Consulting/autoadify-skills
+```
+
+The extension connects the MCP server for you; Gemini opens Autoadify sign-in the first time a tool runs.
+
+**Antigravity**
+
+This repo is also an Antigravity plugin (`.antigravity-plugin/plugin.json` + `mcp_config.json`).
+
+For OpenClaw and Hermes, then connect the MCP server (the skill walks you through it):
 
 ```bash
 # OpenClaw

@@ -1,0 +1,15 @@
+{
+  "name": "autoadify",
+  "version": "1.0.0",
+  "description": "Schedule and publish social media posts (Instagram, Facebook, TikTok, LinkedIn, X, YouTube, Threads, Bluesky), post about your store's products, and generate AI images and videos with Autoadify.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "autoadify": {
+      "url": "https://mcp.autoadify.com/mcp",
+      "type": "http",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

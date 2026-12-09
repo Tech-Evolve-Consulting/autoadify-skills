@@ -1,0 +1,14 @@
+{
+  "name": "autoadify",
+  "displayName": "Autoadify",
+  "description": "Schedule and publish social media posts to Instagram, Facebook, TikTok, LinkedIn, X, YouTube, Threads and Bluesky, write posts about your store's products, and generate AI images and videos.",
+  "version": "1.0.0",
+  "logo": "https://autoadify.com/icon-512.png",
+  "author": { "name": "Autoadify", "url": "https://autoadify.com" },
+  "homepage": "https://autoadify.com/mcp",
+  "suggestedPrompts": [
+    "What social channels do I have connected in Autoadify?",
+    "Write posts about three of my in-stock products and save them as drafts",
+    "What's scheduled for next week?"
+  ]
+}
